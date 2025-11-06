@@ -1,0 +1,18 @@
+# Node / React
+node_modules/
+build/
+dist/
+
+# Python / Backend
+__pycache__/
+*.pyc
+
+# Docker logs
+*.log
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+
+# Helm charts
+*.tgz
